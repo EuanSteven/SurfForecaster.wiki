@@ -14,4 +14,6 @@
    * [Finding Content in Cache_File](https://www.reddit.com/r/learnprogramming/comments/ntsu78/creating_string1_with_constantly_changing/)
 
    ### Other
-   * [For Typing Effect](https://www.codegrepper.com/code-examples/python/python+typing+effect) 
+   * [For Typing Effect](https://www.codegrepper.com/code-examples/python/python+typing+effect)
+   * [Gitbook](https://www.gitbook.com/)
+   * [wsldl for the README.MD style](https://github.com/yuk7/wsldl)
