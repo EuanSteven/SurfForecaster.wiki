@@ -1,6 +1,8 @@
 * [🏠Home](https://github.com/Xioto/python-surf-forecast/wiki)
 
 * [👨‍💻Working On](https://github.com/xioto/python-surf-forecast/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BBWorking-On)
+
+* [🚫Known Issues](https://github.com/xioto/python-surf-forecast/wiki/%23%23-%F0%9F%9A%ABKnown-Issues)
     
 * [💻Requirements](https://github.com/Xioto/python-surf-forecast/wiki/%F0%9F%92%BBRequirements) 
    
