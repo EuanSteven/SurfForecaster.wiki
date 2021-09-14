@@ -10,5 +10,6 @@ A Python Script to check the Surf Forecast
 
 [See here for a detailed documentation!](https://github.com/Xioto/python-surf-forecast/wiki)
 
-## NOTE -
-* THIS SCRIPT WILL NOT WORK IF IT IS A WEEKDAY, IT WILL ONLY CHECK AT THE WEEKEND!
+## 👨‍💻Working On
+
+* Checking on surf forecast for Sunday, on a custom weekday. (14/09) 
