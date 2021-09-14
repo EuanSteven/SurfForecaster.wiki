@@ -8,8 +8,3 @@ A Python Script to check the Surf Forecast
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 ![License](https://img.shields.io/github/license/Xioto/python-surf-forecast)
 
-[See here for a detailed documentation!](https://github.com/Xioto/python-surf-forecast/wiki)
-
-## 👨‍💻Working On
-
-* Checking on surf forecast for Sunday, on a custom weekday. (14/09) 
