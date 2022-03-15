@@ -1,5 +1,6 @@
 
-**Note:**
+**Note: You may wish to run this script in a virtual environment, as these modules will install system-wide. To find out more, [see here](https://realpython.com/python-virtual-environments-a-primer/#using-virtual-environments)**
+
 1. Clone the repo
    ```sh
    git clone https://github.com/Xioto/python-surf-forecast
